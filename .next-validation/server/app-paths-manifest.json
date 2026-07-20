@@ -1,0 +1,14 @@
+{
+  "/(app)/feed/page": "app/(app)/feed/page.js",
+  "/(app)/network/page": "app/(app)/network/page.js",
+  "/(app)/notifications/page": "app/(app)/notifications/page.js",
+  "/(app)/profile/[id]/page": "app/(app)/profile/[id]/page.js",
+  "/(app)/settings/profile/page": "app/(app)/settings/profile/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/auth/error/page": "app/auth/error/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/auth/sign-up-success/page": "app/auth/sign-up-success/page.js",
+  "/auth/sign-up/page": "app/auth/sign-up/page.js",
+  "/page": "app/page.js"
+}
